@@ -1,0 +1,2135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Azania House Preschool & Daycare – Growing Minds, Nurturing Hearts</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style id="app-style">
+    :root {
+      --primary: #77A359;
+      --secondary: #F2C94C;
+      --accent: #E5B162;
+      --light: #F7F3E9;
+      --dark: #54483A;
+      --gray: #8B8378;
+      --white: #FFFFFF;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--dark);
+      background-color: var(--light);
+      overflow-x: hidden;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Quicksand', sans-serif;
+      font-weight: 700;
+    }
+    
+    .navbar {
+      background-color: var(--white);
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    .navbar-brand img {
+      height: 50px;
+    }
+    
+    .nav-link {
+      color: var(--dark);
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      transition: all 0.3s ease;
+    }
+    
+    .nav-link:hover, .nav-link.active {
+      color: var(--primary);
+    }
+    
+    .btn-primary {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(119, 163, 89, 0.3);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      background-color: #698f4d;
+      border-color: #698f4d;
+      transform: translateY(-3px);
+    }
+    
+    .btn-secondary {
+      background-color: var(--secondary);
+      border-color: var(--secondary);
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(242, 201, 76, 0.3);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-secondary:hover {
+      background-color: #e0b73b;
+      border-color: #e0b73b;
+      transform: translateY(-3px);
+    }
+    
+    .btn-outline-primary {
+      color: var(--primary);
+      border-color: var(--primary);
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    
+    .btn-outline-primary:hover {
+      background-color: var(--primary);
+      color: white;
+      transform: translateY(-3px);
+    }
+    
+    .hero {
+      position: relative;
+      height: 80vh;
+      min-height: 500px;
+      background-color: #698f4d;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    
+    .hero-image {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.8;
+      z-index: 1;
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 650px;
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 3rem;
+      border-radius: 15px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    }
+    
+    .announcement-bar {
+      background-color: var(--secondary);
+      color: var(--dark);
+      padding: 12px 0;
+      font-weight: 500;
+    }
+    
+    .section {
+      padding: 5rem 0;
+    }
+    
+    .section-title {
+      position: relative;
+      margin-bottom: 3rem;
+      display: inline-block;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background-color: var(--primary);
+    }
+    
+    .feature-card {
+      background-color: var(--white);
+      padding: 2.5rem;
+      border-radius: 15px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+      height: 100%;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .feature-icon {
+      font-size: 2.5rem;
+      color: var(--primary);
+      margin-bottom: 1.5rem;
+    }
+    
+    .program-card {
+      background-color: var(--white);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+      height: 100%;
+    }
+    
+    .program-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .program-card img {
+      height: 200px;
+      width: 100%;
+      object-fit: cover;
+    }
+    
+    .program-card-body {
+      padding: 2rem;
+    }
+    
+    .team-member {
+      background-color: var(--white);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+      height: 100%;
+    }
+    
+    .team-member:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .team-member img {
+      height: 250px;
+      width: 100%;
+      object-fit: cover;
+    }
+    
+    .team-member-info {
+      padding: 1.5rem;
+      text-align: center;
+    }
+    
+    .team-member-name {
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+    
+    .team-member-position {
+      color: var(--gray);
+      font-size: 0.9rem;
+    }
+    
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+    }
+    
+    .gallery-item img {
+      transition: transform 0.5s ease;
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+    
+    .testimonial-card {
+      background-color: var(--white);
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+      margin-bottom: 2rem;
+      position: relative;
+    }
+    
+    .testimonial-card::before {
+      content: '\201C';
+      font-family: Georgia, serif;
+      font-size: 5rem;
+      color: rgba(119, 163, 89, 0.1);
+      position: absolute;
+      top: 10px;
+      left: 20px;
+    }
+    
+    .testimonial-text {
+      font-style: italic;
+      margin-bottom: 1.5rem;
+    }
+    
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+    }
+    
+    .testimonial-author img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-right: 15px;
+      object-fit: cover;
+    }
+    
+    .form-control {
+      padding: 12px 15px;
+      border: 1px solid #e1e1e1;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+    
+    .form-control:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 0.2rem rgba(119, 163, 89, 0.25);
+    }
+    
+    .footer {
+      background-color: var(--dark);
+      color: var(--light);
+      padding: 4rem 0 2rem;
+    }
+    
+    .footer h5 {
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+    
+    .footer-link {
+      color: var(--light);
+      margin-bottom: 0.8rem;
+      display: block;
+      transition: all 0.3s ease;
+    }
+    
+    .footer-link:hover {
+      color: var(--secondary);
+      text-decoration: none;
+      transform: translateX(5px);
+    }
+    
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: var(--light);
+      margin-right: 10px;
+      transition: all 0.3s ease;
+    }
+    
+    .social-link:hover {
+      background-color: var(--primary);
+      color: var(--white);
+      transform: translateY(-3px);
+    }
+    
+    .copyright {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 1.5rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+    
+    /* Login Forms */
+    .login-form {
+      background-color: var(--white);
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      padding: 3rem;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    
+    .login-form h3 {
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+    
+    /* Programs Page */
+    .age-group-card {
+      border-radius: 15px;
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+      background-color: var(--white);
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+    }
+    
+    .age-group-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .age-group-icon {
+      font-size: 3rem;
+      color: var(--primary);
+      margin-bottom: 1.5rem;
+    }
+    
+    /* Milestones Page */
+    .milestone-timeline {
+      position: relative;
+      padding-left: 50px;
+      margin-bottom: 3rem;
+    }
+    
+    .milestone-timeline::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 20px;
+      width: 2px;
+      background-color: var(--primary);
+    }
+    
+    .milestone-item {
+      position: relative;
+      margin-bottom: 2rem;
+      padding: 1.5rem;
+      background-color: var(--white);
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    .milestone-item::before {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: var(--secondary);
+      left: -40px;
+      top: 25px;
+    }
+    
+    /* Contact Page */
+    .contact-info {
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: flex-start;
+    }
+    
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      background-color: var(--primary);
+      border-radius: 50%;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 15px;
+      flex-shrink: 0;
+    }
+    
+    .contact-text {
+      line-height: 1.5;
+    }
+    
+    .map-container {
+      height: 400px;
+      width: 100%;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Portal Dashboards */
+    .portal-sidebar {
+      background-color: var(--primary);
+      color: white;
+      padding: 2rem 1rem;
+      border-radius: 10px;
+      height: 100%;
+    }
+    
+    .portal-sidebar .nav-link {
+      color: rgba(255, 255, 255, 0.8);
+      padding: 0.8rem 1rem;
+      border-radius: 5px;
+      margin-bottom: 0.5rem;
+      transition: all 0.3s ease;
+    }
+    
+    .portal-sidebar .nav-link:hover,
+    .portal-sidebar .nav-link.active {
+      background-color: rgba(255, 255, 255, 0.2);
+      color: white;
+    }
+    
+    .portal-sidebar .nav-link i {
+      margin-right: 10px;
+      width: 20px;
+      text-align: center;
+    }
+    
+    .dashboard-card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      height: 100%;
+    }
+    
+    .dashboard-card-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+    }
+    
+    .dashboard-card-title i {
+      margin-right: 10px;
+      color: var(--primary);
+    }
+    
+    .dashboard-stat {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 1.5rem;
+    }
+    
+    .stat-value {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+    
+    .stat-label {
+      color: var(--gray);
+      font-size: 0.9rem;
+    }
+    
+    .profile-image {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid white;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .hero {
+        height: 60vh;
+      }
+      
+      .hero-content {
+        padding: 2rem;
+      }
+      
+      .section {
+        padding: 3rem 0;
+      }
+      
+      .program-card img,
+      .team-member img {
+        height: 180px;
+      }
+      
+      .milestone-timeline {
+        padding-left: 40px;
+      }
+      
+      .milestone-timeline::before {
+        left: 15px;
+      }
+      
+      .milestone-item::before {
+        left: -30px;
+      }
+    }
+
+    /* Animation */
+    .fade-in {
+      animation: fadeIn 0.5s ease-in-out;
+    }
+    
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    /* Pattern background */
+    .pattern-bg {
+      background-color: var(--light);
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2377a359' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .active-page {
+      display: block;
+    }
+    
+    .inactive-page {
+      display: none;
+    }
+  </style>
+</head>
+<body class="pattern-bg">
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="javascript:void(0)">
+        <img src="https://cdn.pixabay.com/photo/2017/01/31/13/14/animal-2023924_960_720.png" alt="Azania House Logo">
+        <span class="ms-2 d-none d-md-inline">Azania House</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="javascript:void(0)" data-page="home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)" data-page="about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)" data-page="programs">Programs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)" data-page="milestones">Milestones</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)" data-page="admissions">Admissions</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript:void(0)" data-page="contact">Contact</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="javascript:void(0)" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+              Login
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="javascript:void(0)" data-page="parent-login">Parent Portal</a></li>
+              <li><a class="dropdown-item" href="javascript:void(0)" data-page="teacher-login">Teacher Portal</a></li>
+            </ul>
+          </li>
+        </ul>
+        <a href="javascript:void(0)" class="btn btn-primary ms-lg-3" data-page="admissions">Enrol Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME PAGE -->
+  <div id="home" class="page active-page">
+    <!-- Hero Section -->
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1553672406-55f0b2129d30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHwxMTJ8fENoaWxkcmVuJTIwcGxheWluZ3xlbnwwfHx8fDE3NjE4MjEyMTV8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Children playing" class="hero-image">
+      <div class="container">
+        <div class="hero-content" data-aos="fade-right">
+          <h1 class="mb-4">Growing Minds, Nurturing Hearts</h1>
+          <p class="lead mb-4">Welcome to Azania House Preschool & Daycare, where we provide a nurturing environment for your child's holistic development, creativity, and cultural pride.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="javascript:void(0)" class="btn btn-primary me-2" data-page="admissions">Enrol Now</a>
+            <a href="javascript:void(0)" class="btn btn-outline-primary" data-page="about">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between flex-wrap">
+          <div class="d-flex align-items-center">
+            <i class="fas fa-bullhorn me-2"></i>
+            <span>Parent-Teacher Meeting: 15 June 2025 • Term Break: 20-30 June 2025</span>
+          </div>
+          <a href="javascript:void(0)" class="text-dark"><strong>View Calendar <i class="fas fa-arrow-right ms-1"></i></strong></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features Section -->
+    <section class="section">
+      <div class="container">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-6 text-center">
+            <h2 class="section-title text-center">Why Choose Us</h2>
+            <p>At Azania House, we create a nurturing environment where children can learn, play, and grow into confident individuals.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4 mb-4" data-aos="fade-up">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-heart"></i>
+              </div>
+              <h4>Nurturing Environment</h4>
+              <p>We provide a warm, caring atmosphere where children feel safe, loved, and encouraged to explore and learn.</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-book-open"></i>
+              </div>
+              <h4>Holistic Development</h4>
+              <p>Our curriculum focuses on developing the whole child - intellectually, socially, emotionally, and physically.</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <h4>Cultural Pride</h4>
+              <p>We celebrate our rich African heritage, instilling a sense of cultural identity and pride in our children.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Preview Section -->
+    <section class="section bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-right">
+            <h2 class="section-title">Our Programs</h2>
+            <p>Our age-appropriate programs are designed to meet the developmental needs of children from 3 months to 5 years.</p>
+            <p>Through play-based learning, we provide experiences that develop curiosity, critical thinking, and a love for learning.</p>
+            <a href="javascript:void(0)" class="btn btn-primary mt-3" data-page="programs">Explore Programs</a>
+          </div>
+          <div class="col-lg-7">
+            <div class="row">
+              <div class="col-md-6 mb-4" data-aos="fade-up">
+                <div class="program-card">
+                  <img src="https://images.unsplash.com/photo-1619704684523-4c80099dc332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHwyNnx8Y2FydG9vbiUyMGluZmFudCUyMGNhcmV8ZW58MHx8fHwxNzYxODIwODI4fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Infant Care">
+                  <div class="program-card-body">
+                    <h4>Infant Care</h4>
+                    <p>For babies aged 3-12 months, focusing on sensory development and nurturing care.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="program-card">
+                  <img src="https://images.unsplash.com/photo-1600563093202-337471bde37e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHw1fHxUb2RkbGVyJTIwUHJvZ3JhbXxlbnwwfHx8fDE3NjE4MjA4NTh8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Toddler Program">
+                  <div class="program-card-body">
+                    <h4>Toddler Program</h4>
+                    <p>For children aged 1-3 years, encouraging exploration and early language development.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="program-card">
+                  <img src="https://images.unsplash.com/photo-1564429238817-393bd4286b2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHw5fHxQcmVzY2hvb2wlMjBSZWFkaW5lc3N8ZW58MHx8fHwxNzYxODIwODQyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Preschool Readiness">
+                  <div class="program-card-body">
+                    <h4>Preschool Readiness</h4>
+                    <p>For children aged 3-5 years, preparing them for successful school transition.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="program-card">
+                  <img src="https://cdn.pixabay.com/photo/2017/02/16/19/47/bokeh-2072271_960_720.jpg" alt="Daily Routine">
+                  <div class="program-card-body">
+                    <h4>Daily Routine</h4>
+                    <p>Structured yet flexible schedules that include learning, play, meals, and rest.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+      <div class="container">
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-6 text-center">
+            <h2 class="section-title text-center">What Parents Say</h2>
+            <p>Don't just take our word for it. Here's what our parents have to say about Azania House.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-6 mb-4" data-aos="fade-up">
+            <div class="testimonial-card">
+              <p class="testimonial-text">"Azania House has been a second home for my daughter. The teachers are caring, and the curriculum is engaging. I've seen tremendous growth in her confidence and learning abilities."</p>
+              <div class="testimonial-author">
+                <img src="https://cdn.pixabay.com/photo/2018/04/27/03/51/woman-3353702_960_720.jpg" alt="Parent">
+                <div>
+                  <h5 class="mb-0">Thandi Ndlovu</h5>
+                  <small class="text-muted">Parent of Amahle, 4 years</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonial-card">
+              <p class="testimonial-text">"The cultural education at Azania House is exceptional. My son has developed a strong sense of identity and pride in his heritage, alongside excellent academic foundations."</p>
+              <div class="testimonial-author">
+                <img src="https://cdn.pixabay.com/photo/2019/02/11/20/20/woman-3990680_960_720.jpg" alt="Parent">
+                <div>
+                  <h5 class="mb-0">Lerato Molefe</h5>
+                  <small class="text-muted">Parent of Thabo, 5 years</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section bg-primary text-white">
+      <div class="container text-center">
+        <h2 class="mb-4" data-aos="fade-up">Ready to Join Our Family?</h2>
+        <p class="lead mb-4" data-aos="fade-up">Enrol your child today and give them the best start in life with Azania House.</p>
+        <div data-aos="fade-up">
+          <a href="javascript:void(0)" class="btn btn-secondary btn-lg me-3 mb-2" data-page="admissions">Enrol Now</a>
+          <a href="javascript:void(0)" class="btn btn-outline-light btn-lg mb-2" data-page="contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ABOUT US PAGE -->
+  <div id="about" class="page inactive-page">
+    <section class="py-5">
+      <div class="container">
+        <h1 class="text-center mb-5">About Azania House</h1>
+        <div class="row align-items-center mb-5">
+          <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+            <h2 class="section-title">Our Story</h2>
+            <p>Azania House was founded in 2015 with a vision to create a nurturing environment where children could learn, play, and grow while embracing their cultural heritage.</p>
+            <p>Starting with just 12 children in a small building, we have since grown into a thriving preschool and daycare center trusted by many families in Moletjie and surrounding areas.</p>
+            <p>Our name "Azania" reflects our commitment to African identity and pride, while "House" emphasizes our family-like atmosphere where every child is valued and cherished.</p>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHwxMXx8S2luZGVyZ2FyZGVufGVufDB8fHx8MTc2MTgyMDkzNnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Azania House Building" class="img-fluid rounded-4 shadow">
+          </div>
+        </div>
+        
+        <div class="row align-items-center mb-5 flex-lg-row-reverse">
+          <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-left">
+            <h2 class="section-title">Our Philosophy</h2>
+            <p>At Azania House, we believe that every child is unique and deserves an education that nurtures their individual strengths and interests.</p>
+            <p>Our teaching approach is based on the principles of play-based learning, where children learn through exploration, inquiry, and discovery in a supportive environment.</p>
+            <p>We emphasize holistic development, focusing not only on academic skills but also on social, emotional, physical, and cultural growth.</p>
+          </div>
+          <div class="col-lg-6" data-aos="fade-right">
+            <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHwzNnx8Q2hpbGRyZW4lMjBMZWFybmluZ3xlbnwwfHx8fDE3NjE4MjEyNTR8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Children Learning" class="img-fluid rounded-4 shadow">
+          </div>
+        </div>
+        
+        <div class="row mb-5">
+          <div class="col-12 text-center" data-aos="fade-up">
+            <h2 class="section-title text-center">Our Values</h2>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-heart"></i>
+              </div>
+              <h4>Nurturing Care</h4>
+              <p>We provide a warm, loving environment where children feel secure and supported in their learning journey.</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-handshake"></i>
+              </div>
+              <h4>Respect</h4>
+              <p>We foster respect for self, others, and the environment, teaching children to appreciate diversity and uniqueness.</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-lightbulb"></i>
+              </div>
+              <h4>Creativity</h4>
+              <p>We encourage creative thinking, problem-solving, and self-expression through various forms of play and activities.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row mb-5">
+          <div class="col-12 text-center" data-aos="fade-up">
+            <h2 class="section-title text-center">Our Team</h2>
+            <p class="mb-5">Meet our dedicated team of early childhood educators who are passionate about nurturing young minds.</p>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up">
+            <div class="team-member">
+              <img src="https://images.unsplash.com/photo-1501349800519-48093d60bde0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHwzNHx8dGVhY2hlcnxlbnwwfHx8fDE3NjE4MjA5MTN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Principal">
+              <div class="team-member-info">
+                <h4 class="team-member-name">Nomsa Mokoena</h4>
+                <p class="team-member-position">Principal & Founder</p>
+                <p>With over 20 years of experience in early childhood education, Nomsa leads our team with passion and vision.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member">
+              <img src="https://images.unsplash.com/photo-1585984968562-1443b72fb0dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHw3fHxUZWFjaGVyJTIwY2FydG9vbnxlbnwwfHx8fDE3NjE4MjA5NjB8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Head Teacher">
+              <div class="team-member-info">
+                <h4 class="team-member-name">Precious Nkosi</h4>
+                <p class="team-member-position">Head Teacher</p>
+                <p>Precious specializes in early literacy and has been with Azania House for 8 years, developing our curriculum.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member">
+              <img src="https://images.unsplash.com/photo-1587323655395-b1c77a12c89a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHw3fHxraW5kZXJnYXJkZW58ZW58MHx8fHwxNzYxODIwOTc2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Care Coordinator">
+              <div class="team-member-info">
+                <h4 class="team-member-name">Thabo Makgoba</h4>
+                <p class="team-member-position">Care Coordinator</p>
+                <p>Thabo ensures our facilities provide a safe, nurturing environment for all children in our care.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row">
+          <div class="col-12 text-center mb-5" data-aos="fade-up">
+            <h2 class="section-title text-center">Our Facilities</h2>
+            <p>Explore our thoughtfully designed spaces that encourage learning, play, and discovery.</p>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up">
+            <div class="gallery-item">
+              <img src="https://images.unsplash.com/photo-1600821986515-3ef5b0f29f39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHwxMHx8S2luZGVyZ2FyZGVufGVufDB8fHx8MTc2MTgyMDkzNnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Classroom" class="img-fluid">
+            </div>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="gallery-item">
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHwxMXx8S2luZGVyZ2FyZGVufGVufDB8fHx8MTc2MTgyMDkzNnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Reading Corner" class="img-fluid">
+            </div>
+          </div>
+          <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="gallery-item">
+              <img src="https://images.unsplash.com/photo-1558403565-783711d410e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHw1OXx8UGxheWdyb3VuZHxlbnwwfHx8fDE3NjE4MjExNjN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Playground" class="img-fluid">
+            </div>
+          </div>
+          <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="gallery-item">
+              <img src="https://images.unsplash.com/photo-1679085729839-9b808325c594?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHw5NHx8S2luZGVyZ2FyZGVufGVufDB8fHx8MTc2MTgyMTA3NHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Dining Area" class="img-fluid">
+            </div>
+          </div>
+          <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="gallery-item">
+              <img src="https://cdn.pixabay.com/photo/2017/07/31/23/45/pen-2562078_960_720.jpg" alt="Art Corner" class="img-fluid">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PROGRAMS PAGE -->
+  <div id="programs" class="page inactive-page">
+    <section class="py-5">
+      <div class="container">
+        <h1 class="text-center mb-5">Our Programs</h1>
+        
+        <div class="row mb-5">
+          <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+            <h2 class="section-title">Education Philosophy</h2>
+            <p>At Azania House, we believe that children learn best through play and hands-on experiences. Our curriculum is designed to nurture the whole child, focusing on:</p>
+            <ul class="list-unstyled">
+              <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> Cognitive development and problem-solving skills</li>
+              <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> Social and emotional growth</li>
+              <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> Language and early literacy</li>
+              <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> Physical development and coordination</li>
+              <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> Cultural awareness and pride</li>
+            </ul>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1541018939203-36eeab6d5721?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHw1MHx8a2luZGVyZ2FyZGVufGVufDB8fHx8MTc2MTgyMTEyOHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Learning Materials" class="img-fluid rounded-4 shadow">
+          </div>
+        </div>
+        
+        <div class="row mb-5">
+          <div class="col-12 text-center" data-aos="fade-up">
+            <h2 class="section-title text-center">Age Group Programs</h2>
+            <p class="mb-5">Our programs are tailored to meet the specific developmental needs of children at different stages.</p>
+          </div>
+          
+          <div class="col-lg-6 mb-4" data-aos="fade-up">
+            <div class="age-group-card">
+              <div class="age-group-icon">
+                <i class="fas fa-baby"></i>
+              </div>
+              <h3>Infant Care (3-12 months)</h3>
+              <p class="lead">A nurturing environment focused on sensory development and individualized care.</p>
+              <hr>
+              <h5>Key Features:</h5>
+              <ul>
+                <li>Low child-to-caregiver ratio (3:1)</li>
+                <li>Personalized feeding and sleeping schedules</li>
+                <li>Sensory-rich environments</li>
+                <li>Tummy time and motor skill development</li>
+                <li>Introduction to music and language</li>
+              </ul>
+              <h5>Daily Schedule:</h5>
+              <p>Our infant program follows each baby's individual rhythm while gradually introducing predictable routines for feeding, napping, play, and sensory exploration.</p>
+            </div>
+          </div>
+          
+          <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="age-group-card">
+              <div class="age-group-icon">
+                <i class="fas fa-child"></i>
+              </div>
+              <h3>Toddler Program (1-3 years)</h3>
+              <p class="lead">An active, exploratory program supporting growing independence and language acquisition.</p>
+              <hr>
+              <h5>Key Features:</h5>
+              <ul>
+                <li>Child-to-teacher ratio of 5:1</li>
+                <li>Self-help skills development</li>
+                <li>Early language enrichment</li>
+                <li>Sensory play and exploration</li>
+                <li>Introductory social skills</li>
+              </ul>
+              <h5>Daily Schedule:</h5>
+              <p>7:00-9:00 - Arrival & Free Play<br>
+                 9:00-9:30 - Morning Circle & Songs<br>
+                 9:30-10:30 - Outdoor Play<br>
+                 10:30-11:00 - Snack Time<br>
+                 11:00-12:00 - Activity Centers<br>
+                 12:00-2:00 - Lunch & Nap Time<br>
+                 2:00-4:30 - Afternoon Activities<br>
+                 4:30-5:30 - Departure
+              </p>
+            </div>
+          </div>
+          
+          <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="age-group-card">
+              <div class="age-group-icon">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <h3>Preschool Readiness (3-5 years)</h3>
+              <p class="lead">A comprehensive program preparing children for successful school transition.</p>
+              <hr>
+              <h5>Key Features:</h5>
+              <ul>
+                <li>Child-to-teacher ratio of 8:1</li>
+                <li>Pre-literacy and numeracy skills</li>
+                <li>Project-based learning</li>
+                <li>Social-emotional development</li>
+                <li>Cultural education and African heritage</li>
+              </ul>
+              <h5>Daily Schedule:</h5>
+              <p>7:00-8:30 - Arrival & Free Choice<br>
+                 8:30-9:15 - Morning Meeting<br>
+                 9:15-10:30 - Learning Centers<br>
+                 10:30-11:00 - Snack Time<br>
+                 11:00-12:00 - Outdoor Exploration<br>
+                 12:00-1:00 - Lunch<br>
+                 1:00-2:30 - Rest/Quiet Activities<br>
+                 2:30-3:30 - Theme Projects<br>
+                 3:30-4:00 - Story Time<br>
+                 4:00-5:30 - Free Play & Departure
+              </p>
+            </div>
+          </div>
+          
+          <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="age-group-card">
+              <div class="age-group-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <h3>Daily Routine Overview</h3>
+              <p class="lead">A structured yet flexible framework that provides security and predictability.</p>
+              <hr>
+              <h5>Key Elements:</h5>
+              <ul>
+                <li>Consistent arrival and departure routines</li>
+                <li>Balance of active and quiet activities</li>
+                <li>Outdoor play time (weather permitting)</li>
+                <li>Nutritious meals and snacks</li>
+                <li>Rest periods appropriate for age</li>
+                <li>Group and individual activities</li>
+              </ul>
+              <h5>Special Activities:</h5>
+              <p>Throughout the week, children engage in special activities including:</p>
+              <ul>
+                <li>Music & Movement (Mondays)</li>
+                <li>Art Exploration (Tuesdays)</li>
+                <li>Nature Discovery (Wednesdays)</li>
+                <li>Cultural Learning (Thursdays)</li>
+                <li>Celebration Day (Fridays)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row">
+          <div class="col-12 text-center" data-aos="fade-up">
+            <h2 class="section-title text-center mb-5">Enrollment Information</h2>
+          </div>
+          <div class="col-md-6 mb-4" data-aos="fade-right">
+            <h4>Hours of Operation</h4>
+            <p>Monday to Friday: 7:00 AM - 5:30 PM<br>
+            Weekends: Closed<br>
+            Public Holidays: Closed</p>
+            
+            <h4 class="mt-4">Enrollment Options</h4>
+            <ul>
+              <li>Full-time: 5 days per week</li>
+              <li>Part-time: 2 or 3 days per week (limited availability)</li>
+              <li>Half-day options available for preschool program</li>
+            </ul>
+          </div>
+          <div class="col-md-6 mb-4" data-aos="fade-left">
+            <div class="card border-0 shadow-sm">
+              <div class="card-body">
+                <h4 class="card-title">Ready to Enroll?</h4>
+                <p>Secure your child's spot in our nurturing and educational programs.</p>
+                <a href="javascript:void(0)" class="btn btn-primary w-100" data-page="admissions">Begin Enrollment Process</a>
+                <hr>
+                <p class="mb-2"><i class="fas fa-map-marker-alt me-2 text-primary"></i> Moletjie, Limpopo, South Africa</p>
+                <p class="mb-0"><i class="fas fa-phone me-2 text-primary"></i> +27 15 123 4567</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- MILESTONES & GUIDANCE PAGE -->
+  <div id="milestones" class="page inactive-page">
+    <section class="py-5">
+      <div class="container">
+        <h1 class="text-center mb-5">Child Development Milestones & Educational Guidance</h1>
+        
+        <div class="row mb-5">
+          <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+            <h2 class="section-title">Understanding Child Development</h2>
+            <p>Every child develops at their own pace, but there are general milestones that can help parents and educators track progress and provide appropriate support.</p>
+            <p>At Azania House, we observe and document each child's development journey, celebrating their achievements and providing targeted support when needed.</p>
+            <p>Our milestone tracking is not about comparison but about understanding each child's unique path and ensuring they have the resources they need to thrive.</p>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <img src="https://cdn.pixabay.com/photo/2015/06/22/08/37/children-817365_960_720.jpg" alt="Child Development" class="img-fluid rounded-4 shadow">
+          </div>
+        </div>
+        
+        <div class="row mb-5">
+          <div class="col-12" data-aos="fade-up">
+            <h2 class="section-title text-center mb-5">Development Milestones</h2>
+          </div>
+          
+          <div class="col-12">
+            <div class="milestone-timeline">
+              <div class="milestone-item" data-aos="fade-up">
+                <h3>Infants (3-12 months)</h3>
+                <div class="row">
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Physical</h5>
+                    <ul>
+                      <li>Holds head up</li>
+                      <li>Rolls over</li>
+                      <li>Sits without support</li>
+                      <li>Crawls</li>
+                      <li>May pull to stand</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Cognitive</h5>
+                    <ul>
+                      <li>Tracks moving objects</li>
+                      <li>Explores objects with mouth</li>
+                      <li>Finds partially hidden objects</li>
+                      <li>Transfers objects between hands</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Language</h5>
+                    <ul>
+                      <li>Babbles</li>
+                      <li>Responds to sounds</li>
+                      <li>Makes different cries for different needs</li>
+                      <li>May say simple words like "mama"</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Social-Emotional</h5>
+                    <ul>
+                      <li>Smiles socially</li>
+                      <li>Recognizes familiar faces</li>
+                      <li>May be afraid of strangers</li>
+                      <li>Shows preference for caregivers</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mt-3">
+                  <a href="javascript:void(0)" class="btn btn-sm btn-outline-primary">Download Infant Milestone Checklist</a>
+                </div>
+              </div>
+              
+              <div class="milestone-item" data-aos="fade-up">
+                <h3>Toddlers (1-3 years)</h3>
+                <div class="row">
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Physical</h5>
+                    <ul>
+                      <li>Walks independently</li>
+                      <li>Climbs stairs</li>
+                      <li>Kicks and throws balls</li>
+                      <li>Begins to run</li>
+                      <li>Scribbles with crayons</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Cognitive</h5>
+                    <ul>
+                      <li>Sorts shapes and colors</li>
+                      <li>Follows simple instructions</li>
+                      <li>Builds towers with blocks</li>
+                      <li>Engages in pretend play</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Language</h5>
+                    <ul>
+                      <li>Says 50+ words</li>
+                      <li>Combines two words</li>
+                      <li>Points to named objects</li>
+                      <li>Follows two-step directions</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Social-Emotional</h5>
+                    <ul>
+                      <li>Shows increasing independence</li>
+                      <li>Shows defiant behavior</li>
+                      <li>Imitates others</li>
+                      <li>Shows affection for familiar people</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mt-3">
+                  <a href="javascript:void(0)" class="btn btn-sm btn-outline-primary">Download Toddler Milestone Checklist</a>
+                </div>
+              </div>
+              
+              <div class="milestone-item" data-aos="fade-up">
+                <h3>Preschoolers (3-5 years)</h3>
+                <div class="row">
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Physical</h5>
+                    <ul>
+                      <li>Stands on one foot</li>
+                      <li>Hops and skips</li>
+                      <li>Uses scissors</li>
+                      <li>Draws recognizable shapes</li>
+                      <li>Dresses independently</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Cognitive</h5>
+                    <ul>
+                      <li>Counts to 10 or higher</li>
+                      <li>Names colors and shapes</li>
+                      <li>Understands time concepts</li>
+                      <li>Engages in complex pretend play</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Language</h5>
+                    <ul>
+                      <li>Speaks in full sentences</li>
+                      <li>Tells simple stories</li>
+                      <li>Recognizes some letters</li>
+                      <li>Follows 3-step directions</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-3 mb-3">
+                    <h5 class="text-primary">Social-Emotional</h5>
+                    <ul>
+                      <li>Takes turns and shares</li>
+                      <li>Expresses a range of emotions</li>
+                      <li>Shows interest in playmates</li>
+                      <li>Understands rules and limits</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mt-3">
+                  <a href="javascript:void(0)" class="btn btn-sm btn-outline-primary">Download Preschooler Milestone Checklist</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row mb-5">
+          <div class="col-12 text-center mb-4" data-aos="fade-up">
+            <h2 class="section-title text-center">School Readiness</h2>
+            <p class="mb-5">Preparing children for a successful transition to primary school is an important part of our preschool program.</p>
+          </div>
+          
+          <div class="col-md-6 mb-4" data-aos="fade-right">
+            <div class="feature-card">
+              <h4>Academic Readiness</h4>
+              <ul class="mb-0">
+                <li>Recognizes and writes their name</li>
+                <li>Identifies basic shapes, colors, and numbers</li>
+                <li>Demonstrates early phonological awareness</li>
+                <li>Shows interest in books and stories</li>
+                <li>Can count objects and understand quantity</li>
+                <li>Understands basic spatial concepts</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="col-md-6 mb-4" data-aos="fade-left">
+            <div class="feature-card">
+              <h4>Social-Emotional Readiness</h4>
+              <ul class="mb-0">
+                <li>Separates comfortably from parents/caregivers</li>
+                <li>Takes turns and shares with others</li>
+                <li>Follows simple rules and routines</li>
+                <li>Can focus on tasks for short periods</li>
+                <li>Communicates needs and feelings appropriately</li>
+                <li>Shows confidence in trying new activities</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="col-md-6 mb-4" data-aos="fade-right">
+            <div class="feature-card">
+              <h4>Physical Readiness</h4>
+              <ul class="mb-0">
+                <li>Demonstrates fine motor skills (holding pencils, cutting)</li>
+                <li>Shows appropriate gross motor development</li>
+                <li>Manages self-care tasks (toileting, handwashing)</li>
+                <li>Can sit appropriately for group activities</li>
+                <li>Demonstrates hand dominance</li>
+                <li>Has established basic coordination</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="col-md-6 mb-4" data-aos="fade-left">
+            <div class="feature-card">
+              <h4>Independence & Self-Help</h4>
+              <ul class="mb-0">
+                <li>Opens own lunch containers and water bottles</li>
+                <li>Puts on and takes off outerwear</li>
+                <li>Recognizes own belongings</li>
+                <li>Asks for help when needed</li>
+                <li>Follows multi-step directions</li>
+                <li>Shows problem-solving initiative</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row">
+          <div class="col-12 text-center mb-4" data-aos="fade-up">
+            <h2 class="section-title text-center">Long-Term Educational Guidance</h2>
+            <p>At Azania House, we believe in setting foundations for lifelong learning success.</p>
+          </div>
+          
+          <div class="col-lg-6 mb-4" data-aos="fade-right">
+            <h4>The Early Years Foundation</h4>
+            <p>Research consistently shows that quality early childhood education has long-lasting benefits that extend well into adulthood, including:</p>
+            <ul>
+              <li>Stronger academic performance in primary and high school</li>
+              <li>Better social and emotional adjustment</li>
+              <li>Reduced likelihood of requiring special education services</li>
+              <li>Higher graduation rates and tertiary education enrollment</li>
+              <li>Improved career outcomes and economic self-sufficiency</li>
+            </ul>
+            <p>Our curriculum is designed to build these strong foundations through developmentally appropriate practices.</p>
+          </div>
+          
+          <div class="col-lg-6 mb-4" data-aos="fade-left">
+            <div class="card border-0 shadow">
+              <div class="card-body">
+                <h4 class="card-title">Parent Resources</h4>
+                <p>We provide ongoing support and resources to help parents guide their children's educational journey:</p>
+                <ul class="mb-4">
+                  <li>Quarterly parent workshops on child development topics</li>
+                  <li>Individual parent-teacher conferences</li>
+                  <li>Educational resources library</li>
+                  <li>School transition preparation guides</li>
+                  <li>Connections to community educational resources</li>
+                </ul>
+                <a href="javascript:void(0)" class="btn btn-primary">Download Parent Resource Guide</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ADMISSIONS PAGE -->
+  <div id="admissions" class="page inactive-page">
+    <section class="py-5">
+      <div class="container">
+        <h1 class="text-center mb-5">Admissions</h1>
+        
+        <div class="row mb-5">
+          <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+            <h2 class="section-title">Enrollment Process</h2>
+            <p>Thank you for considering Azania House for your child's early education and care. Here's our simple enrollment process:</p>
+            <div class="d-flex mb-3">
+              <div class="me-3 text-center">
+                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; font-weight: bold;">1</div>
+              </div>
+              <div>
+                <h5>Submit Application</h5>
+                <p>Complete our enrollment application form with your child's and family's information.</p>
+              </div>
+            </div>
+            <div class="d-flex mb-3">
+              <div class="me-3 text-center">
+                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; font-weight: bold;">2</div>
+              </div>
+              <div>
+                <h5>School Visit</h5>
+                <p>Schedule a visit to tour our facilities, meet our staff, and discuss your child's specific needs.</p>
+              </div>
+            </div>
+            <div class="d-flex mb-3">
+              <div class="me-3 text-center">
+                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; font-weight: bold;">3</div>
+              </div>
+              <div>
+                <h5>Document Submission</h5>
+                <p>Submit required documents including immunization records, birth certificate, and emergency contacts.</p>
+              </div>
+            </div>
+            <div class="d-flex">
+              <div class="me-3 text-center">
+                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; font-weight: bold;">4</div>
+              </div>
+              <div>
+                <h5>Enrollment Confirmation</h5>
+                <p>Pay the registration fee and receive your welcome packet with start date and orientation information.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="card border-0 shadow">
+              <div class="card-body p-4">
+                <h3 class="card-title mb-4">Download Our Prospectus</h3>
+                <p>Our comprehensive prospectus contains detailed information about:</p>
+                <ul class="mb-4">
+                  <li>Educational philosophy and approach</li>
+                  <li>Program details for each age group</li>
+                  <li>Staff qualifications and ratios</li>
+                  <li>Facilities and learning environments</li>
+                  <li>Schedule examples</li>
+                  <li>Fee structure and payment policies</li>
+                </ul>
+                <a href="javascript:void(0)" class="btn btn-primary w-100">
+                  <i class="fas fa-download me-2"></i> Download Prospectus (PDF)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row mb-5">
+          <div class="col-12" data-aos="fade-up">
+            <h2 class="section-title text-center mb-5">Fee Structure (2025)</h2>
+            <div class="table-responsive">
+              <table class="table table-striped border">
+                <thead class="table-primary">
+                  <tr>
+                    <th>Program</th>
+                    <th>Age Group</th>
+                    <th>Monthly Fee</th>
+                    <th>Registration Fee</th>
+                    <th>What's Included</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Infant Care</td>
+                    <td>3-12 months</td>
+                    <td>R3,800</td>
+                    <td>R1,500</td>
+                    <td>All meals, diapers, wipes, bedding, daily report</td>
+                  </tr>
+                  <tr>
+                    <td>Toddler Program</td>
+                    <td>1-3 years</td>
+                    <td>R3,500</td>
+                    <td>R1,500</td>
+                    <td>All meals, educational materials, developmental assessments</td>
+                  </tr>
+                  <tr>
+                    <td>Preschool (Full Day)</td>
+                    <td>3-5 years</td>
+                    <td>R3,200</td>
+                    <td>R1,500</td>
+                    <td>All meals, educational materials, school readiness program</td>
+                  </tr>
+                  <tr>
+                    <td>Preschool (Half Day)</td>
+                    <td>3-5 years</td>
+                    <td>R2,400</td>
+                    <td>R1,500</td>
+                    <td>Morning snack, lunch, educational materials, school readiness program</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="mt-3 small">
+              <p><strong>Additional Notes:</strong></p>
+              <ul>
+                <li>10% sibling discount for the second child</li>
+                <li>Annual materials fee: R800 (charged in January)</li>
+                <li>Late pickup fee: R100 per 15 minutes after 5:30 PM</li>
+                <li>Fees are due by the 2nd of each month</li>
+                <li>Various payment methods accepted including EFT, debit order, and cash</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row">
+          <div class="col-12" data-aos="fade-up">
+            <h2 class="section-title text-center mb-5">Enrollment Application</h2>
+          </div>
+          <div class="col-lg-8 mx-auto" data-aos="fade-up">
+            <div class="card border-0 shadow">
+              <div class="card-body p-4">
+                <form id="enrollmentForm">
+                  <h4 class="mb-4">Child Information</h4>
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label for="childFirstName" class="form-label">First Name</label>
+                      <input type="text" class="form-control" id="childFirstName" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="childLastName" class="form-label">Last Name</label>
+                      <input type="text" class="form-control" id="childLastName" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="childDOB" class="form-label">Date of Birth</label>
+                      <input type="date" class="form-control" id="childDOB" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="childGender" class="form-label">Gender</label>
+                      <select class="form-select" id="childGender" required>
+                        <option value="" selected disabled>Select gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Prefer not to say</option>
+                      </select>
+                    </div>
+                  </div>
+                  
+                  <h4 class="mb-4 mt-4">Program Selection</h4>
+                  <div class="mb-3">
+                    <label class="form-label">Desired Program</label>
+                    <div class="form-check mb-2">
+                      <input class="form-check-input" type="radio" name="program" id="infantCare" value="infant">
+                      <label class="form-check-label" for="infantCare">Infant Care (3-12 months)</label>
+                    </div>
+                    <div class="form-check mb-2">
+                      <input class="form-check-input" type="radio" name="program" id="toddlerProgram" value="toddler">
+                      <label class="form-check-label" for="toddlerProgram">Toddler Program (1-3 years)</label>
+                    </div>
+                    <div class="form-check mb-2">
+                      <input class="form-check-input" type="radio" name="program" id="preschoolFull" value="preschool-full">
+                      <label class="form-check-label" for="preschoolFull">Preschool - Full Day (3-5 years)</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="program" id="preschoolHalf" value="preschool-half">
+                      <label class="form-check-label" for="preschoolHalf">Preschool - Half Day (3-5 years)</label>
+                    </div>
+                  </div>
+                  
+                  <div class="mb-3">
+                    <label for="startDate" class="form-label">Desired Start Date</label>
+                    <input type="date" class="form-control" id="startDate" required>
+                  </div>
+                  
+                  <h4 class="mb-4 mt-4">Parent/Guardian Information</h4>
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label for="parentName" class="form-label">Full Name</label>
+                      <input type="text" class="form-control" id="parentName" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="relationship" class="form-label">Relationship to Child</label>
+                      <input type="text" class="form-control" id="relationship" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="parentPhone" class="form-label">Phone Number</label>
+                      <input type="tel" class="form-control" id="parentPhone" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="parentEmail" class="form-label">Email Address</label>
+                      <input type="email" class="form-control" id="parentEmail" required>
+                    </div>
+                    <div class="col-12 mb-3">
+                      <label for="address" class="form-label">Home Address</label>
+                      <textarea class="form-control" id="address" rows="3" required></textarea>
+                    </div>
+                  </div>
+                  
+                  <div class="mb-3">
+                    <label class="form-label">How did you hear about us?</label>
+                    <select class="form-select" required>
+                      <option value="" selected disabled>Select an option</option>
+                      <option value="friend">Friend/Family Referral</option>
+                      <option value="internet">Internet Search</option>
+                      <option value="social">Social Media</option>
+                      <option value="newspaper">Newspaper</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  
+                  <div class="form-check mb-4">
+                    <input class="form-check-input" type="checkbox" id="termsAgree" required>
+                    <label class="form-check-label" for="termsAgree">
+                      I agree to the terms and conditions and acknowledge that submitting this form does not guarantee enrollment.
+                    </label>
+                  </div>
+                  
+                  <button type="submit" class="btn btn-primary w-100">Submit Application</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONTACT PAGE -->
+  <div id="contact" class="page inactive-page">
+    <section class="py-5">
+      <div class="container">
+        <h1 class="text-center mb-5">Contact Us</h1>
+        
+        <div class="row mb-5">
+          <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="mb-4">We'd love to hear from you! Whether you have questions about our programs, want to schedule a visit, or are ready to enroll your child, our team is here to help.</p>
+            
+            <div class="contact-info">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h5 class="mb-1">Our Location</h5>
+                <p class="mb-0">123 Thabo Mbeki Road<br>Moletjie, Polokwane<br>Limpopo, South Africa 0727</p>
+              </div>
+            </div>
+            
+            <div class="contact-info">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-text">
+                <h5 class="mb-1">Phone</h5>
+                <p class="mb-0">+27 15 123 4567<br>+27 72 345 6789</p>
+              </div>
+            </div>
+            
+            <div class="contact-info">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-text">
+                <h5 class="mb-1">Email</h5>
+                <p class="mb-0">info@azaniahouse.co.za<br>admissions@azaniahouse.co.za</p>
+              </div>
+            </div>
+            
+            <div class="contact-info">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-text">
+                <h5 class="mb-1">Hours of Operation</h5>
+                <p class="mb-0">Monday - Friday: 7:00 AM - 5:30 PM<br>Weekends & Public Holidays: Closed</p>
+              </div>
+            </div>
+            
+            <div class="mt-4">
+              <h5>Follow Us</h5>
+              <div class="d-flex">
+                <a href="javascript:void(0)" class="social-link me-2"><i class="fab fa-facebook-f"></i></a>
+                <a href="javascript:void(0)" class="social-link me-2"><i class="fab fa-instagram"></i></a>
+                <a href="javascript:void(0)" class="social-link me-2"><i class="fab fa-twitter"></i></a>
+                <a href="javascript:void(0)" class="social-link"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="card border-0 shadow">
+              <div class="card-body p-4">
+                <h3 class="card-title mb-4">Send Us a Message</h3>
+                <form id="contactForm">
+                  <div class="mb-3">
+                    <label for="name" class="form-label">Your Name</label>
+                    <input type="text" class="form-control" id="name" required>
+                  </div>
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" class="form-control" id="email" required>
+                  </div>
+                  <div class="mb-3">
+                    <label for="phone" class="form-label">Phone Number</label>
+                    <input type="tel" class="form-control" id="phone">
+                  </div>
+                  <div class="mb-3">
+                    <label for="subject" class="form-label">Subject</label>
+                    <select class="form-select" id="subject" required>
+                      <option value="" selected disabled>Select a subject</option>
+                      <option value="enrollment">Enrollment Information</option>
+                      <option value="tour">Schedule a Tour</option>
+                      <option value="program">Program Questions</option>
+                      <option value="fees">Fee Structure</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div class="mb-4">
+                    <label for="message" class="form-label">Your Message</label>
+                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="row">
+          <div class="col-12 text-center mb-4" data-aos="fade-up">
+            <h2 class="section-title text-center">Find Us</h2>
+            <p>Located in the heart of Moletjie, we're easily accessible from most parts of Polokwane.</p>
+          </div>
+          <div class="col-12" data-aos="fade-up">
+            <div class="map-container">
+              <!-- Placeholder for an embedded map -->
+              <img src="https://via.placeholder.com/800x600/4F46E5/FFFFFF?text=home" alt="Map Location" style="width:100%; height:100%; object-fit: cover;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PARENT LOGIN PAGE -->
+  <div id="parent-login" class="page inactive-page">
+    <section class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <div class="login-form" data-aos="fade-up">
+              <h3>Parent Portal Login</h3>
+              <form id="parentLoginForm">
+                <div class="mb-3">
+                  <label for="parentEmail" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="parentEmail" required>
+                </div>
+                <div class="mb-3">
+                  <label for="parentPassword" class="form-label">Password</label>
+                  <input type="password" class="form-control" id="parentPassword" required>
+                </div>
+                <div class="mb-3 form-check">
+                  <input type="checkbox" class="form-check-input" id="rememberMe">
+                  <label class="form-check-label" for="rememberMe">Remember Me</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 mb-3">Login</button>
+                <div class="text-center">
+                  <a href="javascript:void(0)" class="text-decoration-none">Forgot Password?</a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- TEACHER LOGIN PAGE -->
+  <div id="teacher-login" class="page inactive-page">
+    <section class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <div class="login-form" data-aos="fade-up">
+              <h3>Teacher Portal Login</h3>
+              <form id="teacherLoginForm">
+                <div class="mb-3">
+                  <label for="teacherEmail" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="teacherEmail" required>
+                </div>
+                <div class="mb-3">
+                  <label for="teacherPassword" class="form-label">Password</label>
+                  <input type="password" class="form-control" id="teacherPassword" required>
+                </div>
+                <div class="mb-3 form-check">
+                  <input type="checkbox" class="form-check-input" id="rememberTeacher">
+                  <label class="form-check-label" for="rememberTeacher">Remember Me</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 mb-3">Login</button>
+                <div class="text-center">
+                  <a href="javascript:void(0)" class="text-decoration-none">Forgot Password?</a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PARENT DASHBOARD PAGE (will be properly implemented with APIs later) -->
+  <div id="parent-dashboard" class="page inactive-page">
+    <section class="py-5">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-3 mb-4">
+            <div class="portal-sidebar">
+              <div class="text-center mb-4">
+                <img src="https://cdn.pixabay.com/photo/2016/08/08/09/17/avatar-1577909_960_720.png" alt="Parent Avatar" class="profile-image mb-3">
+                <h4 class="mb-0">Welcome, Parent</h4>
+                <p class="small">Last login: May 15, 2025</p>
+              </div>
+              <nav class="nav flex-column">
+                <a class="nav-link active" href="javascript:void(0)"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-file-alt"></i> Progress Reports</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-calendar-check"></i> Attendance</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-images"></i> Photos & Activities</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-calendar"></i> Events Calendar</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-file-invoice"></i> Billing & Payments</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-cog"></i> Settings</a>
+                <a class="nav-link" href="javascript:void(0)" data-page="home"><i class="fas fa-sign-out-alt"></i> Logout</a>
+              </nav>
+            </div>
+          </div>
+          <div class="col-lg-9">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <h2>Parent Dashboard</h2>
+              <div class="text-end">
+                <span class="badge bg-primary p-2">Child: Amahle Ndlovu</span>
+                <span class="badge bg-secondary p-2 ms-2">Class: Preschool Sunshine</span>
+              </div>
+            </div>
+            
+            <div class="row mb-4">
+              <div class="col-md-4 mb-4" data-aos="fade-up">
+                <div class="dashboard-card dashboard-stat">
+                  <div class="stat-value">97%</div>
+                  <div class="stat-label">Attendance Rate</div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="dashboard-card dashboard-stat">
+                  <div class="stat-value">14</div>
+                  <div class="stat-label">New Photos This Week</div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="dashboard-card dashboard-stat">
+                  <div class="stat-value">3</div>
+                  <div class="stat-label">Upcoming Events</div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="row">
+              <div class="col-lg-6 mb-4">
+                <div class="dashboard-card" data-aos="fade-up">
+                  <div class="dashboard-card-title">
+                    <i class="fas fa-star"></i> Recent Milestones
+                  </div>
+                  <p>This is a prototype. The full version will show your child's recent developmental achievements.</p>
+                </div>
+              </div>
+              <div class="col-lg-6 mb-4">
+                <div class="dashboard-card" data-aos="fade-up" data-aos-delay="100">
+                  <div class="dashboard-card-title">
+                    <i class="fas fa-calendar-alt"></i> Upcoming Events
+                  </div>
+                  <p>This is a prototype. The full version will display upcoming school events and activities.</p>
+                </div>
+              </div>
+              <div class="col-lg-8 mb-4">
+                <div class="dashboard-card" data-aos="fade-up" data-aos-delay="200">
+                  <div class="dashboard-card-title">
+                    <i class="fas fa-images"></i> Recent Photos
+                  </div>
+                  <p>This is a prototype. The full version will show recent photos of your child's activities at school.</p>
+                </div>
+              </div>
+              <div class="col-lg-4 mb-4">
+                <div class="dashboard-card" data-aos="fade-up" data-aos-delay="300">
+                  <div class="dashboard-card-title">
+                    <i class="fas fa-bell"></i> Announcements
+                  </div>
+                  <p>This is a prototype. The full version will display important school announcements.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- TEACHER DASHBOARD PAGE (will be properly implemented with APIs later) -->
+  <div id="teacher-dashboard" class="page inactive-page">
+    <section class="py-5">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-3 mb-4">
+            <div class="portal-sidebar">
+              <div class="text-center mb-4">
+                <img src="https://images.unsplash.com/photo-1585984968562-1443b72fb0dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NjkwMjR8MHwxfHNlYXJjaHw3fHxUZWFjaGVyJTIwY2FydG9vbnxlbnwwfHx8fDE3NjE4MjA5NjB8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Teacher Avatar" class="profile-image mb-3">
+                <h4 class="mb-0">Welcome, Teacher</h4>
+                <p class="small">Last login: May 15, 2025</p>
+              </div>
+              <nav class="nav flex-column">
+                <a class="nav-link active" href="javascript:void(0)"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-users"></i> Class Roster</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-file-alt"></i> Progress Reports</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-calendar-check"></i> Attendance</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-upload"></i> Photo Upload</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-comment"></i> Parent Messages</a>
+                <a class="nav-link" href="javascript:void(0)"><i class="fas fa-cog"></i> Settings</a>
+                <a class="nav-link" href="javascript:void(0)" data-page="home"><i class="fas fa-sign-out-alt"></i> Logout</a>
+              </nav>
+            </div>
+          </div>
+          <div class="col-lg-9">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <h2>Teacher Dashboard</h2>
+              <div class="text-end">
+                <span class="badge bg-primary p-2">Class: Preschool Sunshine</span>
+                <span class="badge bg-secondary p-2 ms-2">Students: 15</span>
+              </div>
+            </div>
+            
+            <div class="row mb-4">
+              <div class="col-md-4 mb-4" data-aos="fade-up">
+                <div class="dashboard-card dashboard-stat">
+                  <div class="stat-value">15</div>
+                  <div class="stat-label">Students Present Today</div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="dashboard-card dashboard-stat">
+                  <div class="stat-value">3</div>
+                  <div class="stat-label">Progress Reports Due</div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="dashboard-card dashboard-stat">
+                  <div class="stat-value">5</div>
+                  <div class="stat-label">New Parent Messages</div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="row">
+              <div class="col-lg-6 mb-4">
+                <div class="dashboard-card" data-aos="fade-up">
+                  <div class="dashboard-card-title">
+                    <i class="fas fa-tasks"></i> Today's Activities
+                  </div>
+                  <p>This is a prototype. The full version will show today's scheduled activities for your class.</p>
+                </div>
+              </div>
+              <div class="col-lg-6 mb-4">
+                <div class="dashboard-card" data-aos="fade-up" data-aos-delay="100">
+                  <div class="dashboard-card-title">
+                    <i class="fas fa-calendar-alt"></i> Upcoming Events
+                  </div>
+                  <p>This is a prototype. The full version will display upcoming school events and activities.</p>
+                </div>
+              </div>
+              <div class="col-lg-12 mb-4">
+                <div class="dashboard-card" data-aos="fade-up" data-aos-delay="200">
+                  <div class="dashboard-card-title">
+                    <i class="fas fa-users"></i> Quick Student Update
+                  </div>
+                  <p>This is a prototype. The full version will allow you to quickly record notes and observations for students.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Newsletter & Footer (appears on all pages) -->
+  <section class="py-4 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-3 mb-lg-0" data-aos="fade-right">
+          <h4 class="mb-1">Subscribe to Our Newsletter</h4>
+          <p class="mb-0">Stay updated with school events, educational tips, and important announcements.</p>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <form class="d-flex">
+            <input type="email" class="form-control me-2" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4" data-aos="fade-up">
+          <h5>About Azania House</h5>
+          <p>A nurturing preschool and daycare center focused on holistic development, creativity, and cultural pride for children aged 3 months to 5 years in Moletjie, South Africa.</p>
+          <div class="mt-3">
+            <a href="javascript:void(0)" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="javascript:void(0)" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="javascript:void(0)" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="javascript:void(0)" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+          <h5>Quick Links</h5>
+          <a href="javascript:void(0)" class="footer-link" data-page="about">About Us</a>
+          <a href="javascript:void(0)" class="footer-link" data-page="programs">Programs</a>
+          <a href="javascript:void(0)" class="footer-link" data-page="admissions">Admissions</a>
+          <a href="javascript:void(0)" class="footer-link" data-page="parent-login">Parent Portal</a>
+          <a href="javascript:void(0)" class="footer-link" data-page="milestones">Milestones & Guidance</a>
+          <a href="javascript:void(0)" class="footer-link" data-page="contact">Contact Us</a>
+        </div>
+        <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+          <h5>Contact Information</h5>
+          <p class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> 123 Thabo Mbeki Road, Moletjie, Limpopo, South Africa</p>
+          <p class="mb-2"><i class="fas fa-phone me-2"></i> +27 15 123 4567</p>
+          <p class="mb-2"><i class="fas fa-envelope me-2"></i> info@azaniahouse.co.za</p>
+          <p class="mb-0"><i class="fas fa-clock me-2"></i> Mon-Fri: 7:00 AM - 5:30 PM</p>
+        </div>
+      </div>
+      <div class="copyright text-center">
+        <p>© 2025 Azania House Preschool & Daycare. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script id="app-script">
+    // Initialize AOS animation library
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true
+    });
+    
+    // Handle page navigation
+    document.addEventListener('DOMContentLoaded', function() {
+      // Add click event listeners to all navigation links
+      const navLinks = document.querySelectorAll('[data-page]');
+      navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          const targetPage = this.getAttribute('data-page');
+          switchPage(targetPage);
+        });
+      });
+      
+      // Form submission handlers
+      const forms = document.querySelectorAll('form');
+      forms.forEach(form => {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          
+          // Show a simple alert for form submissions in this prototype
+          alert('This is a prototype. Form submission will be implemented in the full version.');
+          
+          // If it's a login form, redirect to respective dashboard
+          if (this.id === 'parentLoginForm') {
+            switchPage('parent-dashboard');
+          } else if (this.id === 'teacherLoginForm') {
+            switchPage('teacher-dashboard');
+          }
+          
+          // Reset the form
+          this.reset();
+        });
+      });
+    });
+    
+    // Function to switch between pages
+    function switchPage(pageId) {
+      // Hide all pages
+      const pages = document.querySelectorAll('.page');
+      pages.forEach(page => {
+        page.classList.remove('active-page');
+        page.classList.add('inactive-page');
+      });
+      
+      // Show the target page
+      const targetPage = document.getElementById(pageId);
+      if (targetPage) {
+        targetPage.classList.remove('inactive-page');
+        targetPage.classList.add('active-page');
+        window.scrollTo(0, 0);
+      }
+      
+      // Update active state in navbar
+      const navLinks = document.querySelectorAll('.nav-link');
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('data-page') === pageId) {
+          link.classList.add('active');
+        }
+      });
+    }
+    
+    // Initialize dropdowns and tooltips
+    var dropdownElementList = [].slice.call(document.querySelectorAll('.dropdown-toggle'))
+    var dropdownList = dropdownElementList.map(function (dropdownToggleEl) {
+      return new bootstrap.Dropdown(dropdownToggleEl)
+    });
+  </script>
+</body>
+</html>
